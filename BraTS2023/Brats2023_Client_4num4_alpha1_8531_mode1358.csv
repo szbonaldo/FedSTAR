@@ -1,0 +1,220 @@
+data_name,mask_id,mask,pos_mask_ids
+BraTS2021_01017,0,"[False, False, False, True]",[0]
+BraTS2021_01145,0,"[False, False, False, True]",[0]
+BraTS2021_01354,3,"[True, False, False, False]",[3]
+BraTS2021_01112,3,"[True, False, False, False]",[3]
+BraTS2021_00230,3,"[True, False, False, False]",[3]
+BraTS2021_00081,3,"[True, False, False, False]",[3]
+BraTS2021_00586,3,"[True, False, False, False]",[3]
+BraTS2021_01575,3,"[True, False, False, False]",[3]
+BraTS2021_00324,3,"[True, False, False, False]",[3]
+BraTS2021_01552,3,"[True, False, False, False]",[3]
+BraTS2021_01527,3,"[True, False, False, False]",[3]
+BraTS2021_00108,3,"[True, False, False, False]",[3]
+BraTS2021_01544,3,"[True, False, False, False]",[3]
+BraTS2021_01210,3,"[True, False, False, False]",[3]
+BraTS2021_01321,3,"[True, False, False, False]",[3]
+BraTS2021_01411,3,"[True, False, False, False]",[3]
+BraTS2021_00121,3,"[True, False, False, False]",[3]
+BraTS2021_00266,3,"[True, False, False, False]",[3]
+BraTS2021_00775,3,"[True, False, False, False]",[3]
+BraTS2021_00516,3,"[True, False, False, False]",[3]
+BraTS2021_00733,3,"[True, False, False, False]",[3]
+BraTS2021_00247,3,"[True, False, False, False]",[3]
+BraTS2021_01254,3,"[True, False, False, False]",[3]
+BraTS2021_00012,3,"[True, False, False, False]",[3]
+BraTS2021_01139,3,"[True, False, False, False]",[3]
+BraTS2021_00391,3,"[True, False, False, False]",[3]
+BraTS2021_00628,3,"[True, False, False, False]",[3]
+BraTS2021_00418,3,"[True, False, False, False]",[3]
+BraTS2021_00735,3,"[True, False, False, False]",[3]
+BraTS2021_00808,3,"[True, False, False, False]",[3]
+BraTS2021_01072,3,"[True, False, False, False]",[3]
+BraTS2021_00251,3,"[True, False, False, False]",[3]
+BraTS2021_00020,3,"[True, False, False, False]",[3]
+BraTS2021_01360,3,"[True, False, False, False]",[3]
+BraTS2021_00293,3,"[True, False, False, False]",[3]
+BraTS2021_00674,3,"[True, False, False, False]",[3]
+BraTS2021_01068,3,"[True, False, False, False]",[3]
+BraTS2021_00478,3,"[True, False, False, False]",[3]
+BraTS2021_01665,3,"[True, False, False, False]",[3]
+BraTS2021_01276,3,"[True, False, False, False]",[3]
+BraTS2021_01372,3,"[True, False, False, False]",[3]
+BraTS2021_00543,3,"[True, False, False, False]",[3]
+BraTS2021_01611,3,"[True, False, False, False]",[3]
+BraTS2021_00715,3,"[True, False, False, False]",[3]
+BraTS2021_01339,3,"[True, False, False, False]",[3]
+BraTS2021_01425,3,"[True, False, False, False]",[3]
+BraTS2021_01584,3,"[True, False, False, False]",[3]
+BraTS2021_00802,3,"[True, False, False, False]",[3]
+BraTS2021_01105,3,"[True, False, False, False]",[3]
+BraTS2021_00309,3,"[True, False, False, False]",[3]
+BraTS2021_00446,3,"[True, False, False, False]",[3]
+BraTS2021_00196,3,"[True, False, False, False]",[3]
+BraTS2021_01557,3,"[True, False, False, False]",[3]
+BraTS2021_01169,3,"[True, False, False, False]",[3]
+BraTS2021_00805,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00043,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01149,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00544,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01101,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01532,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01021,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00753,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00414,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01615,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00066,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00811,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01312,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00373,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00796,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01097,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00569,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00019,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01109,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00127,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01046,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00235,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01359,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00217,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01183,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00837,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00724,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00788,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00009,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00154,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00514,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00332,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01176,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01467,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01225,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00737,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_00797,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01460,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01226,4,"[False, True, False, True]","[0, 1, 4]"
+BraTS2021_01448,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00386,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01335,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01546,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01407,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00772,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00656,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00143,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01394,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01076,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01075,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00299,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01600,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01286,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01311,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01213,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01543,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01365,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00668,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00360,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00088,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01505,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01258,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00005,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01077,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01196,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01513,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00663,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01353,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00139,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01434,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00327,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00340,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00263,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01271,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00806,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00306,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00171,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01297,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01269,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01444,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00062,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01205,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00590,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00367,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01578,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_01184,8,"[True, False, False, True]","[0, 3, 8]"
+BraTS2021_00325,9,"[True, True, False, False]","[1, 3, 9]"
+BraTS2021_00529,9,"[True, True, False, False]","[1, 3, 9]"
+BraTS2021_00554,9,"[True, True, False, False]","[1, 3, 9]"
+BraTS2021_00650,9,"[True, True, False, False]","[1, 3, 9]"
+BraTS2021_01412,9,"[True, True, False, False]","[1, 3, 9]"
+BraTS2021_00343,10,"[True, True, True, False]","[1, 2, 3, 5, 6, 9, 10]"
+BraTS2021_00392,10,"[True, True, True, False]","[1, 2, 3, 5, 6, 9, 10]"
+BraTS2021_00211,10,"[True, True, True, False]","[1, 2, 3, 5, 6, 9, 10]"
+BraTS2021_00289,11,"[True, False, True, True]","[0, 2, 3, 6, 7, 8, 11]"
+BraTS2021_00178,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_01648,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_01593,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_00072,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_00773,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_01141,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_01364,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_01418,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_01414,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_00483,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_01577,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_00379,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_00122,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_00780,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_01580,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_00689,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_01309,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_01478,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_00706,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_00768,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_00481,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_01214,12,"[True, True, False, True]","[0, 1, 3, 4, 8, 9, 12]"
+BraTS2021_00250,13,"[False, True, True, True]","[0, 1, 2, 4, 5, 7, 13]"
+BraTS2021_01655,13,"[False, True, True, True]","[0, 1, 2, 4, 5, 7, 13]"
+BraTS2021_01056,13,"[False, True, True, True]","[0, 1, 2, 4, 5, 7, 13]"
+BraTS2021_01632,13,"[False, True, True, True]","[0, 1, 2, 4, 5, 7, 13]"
+BraTS2021_01599,13,"[False, True, True, True]","[0, 1, 2, 4, 5, 7, 13]"
+BraTS2021_00347,13,"[False, True, True, True]","[0, 1, 2, 4, 5, 7, 13]"
+BraTS2021_00714,13,"[False, True, True, True]","[0, 1, 2, 4, 5, 7, 13]"
+BraTS2021_00120,13,"[False, True, True, True]","[0, 1, 2, 4, 5, 7, 13]"
+BraTS2021_00167,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01314,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01585,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01028,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00052,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00285,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01305,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01251,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01430,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01410,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00510,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01350,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01140,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01045,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01378,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00502,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01158,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01536,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01445,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00296,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01450,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00830,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00321,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00048,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01442,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00403,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01421,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01100,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01658,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00018,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00187,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00550,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00172,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00199,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00096,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01040,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01253,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_00615,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01406,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+BraTS2021_01240,14,"[True, True, True, True]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
